@@ -1,0 +1,45 @@
+# LangGraph and Core Dependencies
+langgraph==0.2.45
+langchain==0.3.7
+langchain-openai==0.2.8
+langchain-community==0.3.7
+
+# FastAPI and Web Framework
+fastapi==0.115.0
+python-multipart>=0.0.9
+uvicorn[standard]==0.30.6
+pydantic==2.11.7
+
+# Database (PostgreSQL)
+psycopg2-binary==2.9.10
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.26.0,<2.0.0
+
+# Visualization
+# Charts are rendered client-side (react-chartjs-2). The backend only
+# returns a Chart.js data payload, so matplotlib/seaborn are no longer needed.
+
+# Utilities
+python-dotenv==1.0.1
+jsonschema==4.23.0
+sqlparse==0.5.3
+requests==2.32.4
+httpx>=0.27.0
+
+# Excel export
+openpyxl==3.1.2
+
+# Testing
+pytest==8.4.2
+pytest-asyncio==1.2.0
+
+# Vector DB (Qdrant) and document RAG
+qdrant-client>=1.12.0,<2.0.0
+pypdf>=5.0.0
+python-docx>=1.1.0
+# RAG reranker: bge-reranker-v2-m3 ONNX (onnxruntime + tokenizers, FlashRank-style CPU path)
+onnxruntime>=1.17.0
+tokenizers>=0.15.0
+huggingface_hub>=0.20.0

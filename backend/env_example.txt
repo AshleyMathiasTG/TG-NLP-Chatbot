@@ -1,0 +1,40 @@
+# PostgreSQL — Rosendin Electric (REQUIRED)
+DB_HOST=localhost
+DB_PORT=5432
+DB_USER=postgres
+DB_PASSWORD=your_postgres_password
+DB_NAME=rosendin_electric
+
+# LLM Configuration (Optional - uses stub if not provided)
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_MODEL=gpt-3.5-turbo
+LLM_TEMP_SQL=0.1
+LLM_TEMP_NL=0.3
+
+# Document RAG (PDF/DOCX) — local NumPy vector store (no Qdrant/Docker required)
+# Only OPENAI_API_KEY is required for embeddings. Optional:
+# RAG_STORE_PATH=./data/rag_store
+QDRANT_EMBEDDING_MODEL=text-embedding-3-small
+QDRANT_TOP_K=5
+RAG_CHUNK_SIZE=1000
+RAG_CHUNK_OVERLAP=150
+# Cross-encoder reranker (bge-reranker-v2-m3 ONNX, CPU)
+RAG_RERANK_ENABLED=true
+RAG_RERANK_FETCH_K=20
+RAG_RERANK_MAX_LENGTH=512
+RAG_RERANK_THREADS=0
+# RAG_RERANK_MODEL_DIR=./data/reranker_models/bge-reranker-v2-m3-onnx
+
+# Redis Agent Memory Service (Optional - graceful degradation if not configured)
+REDIS_AGENT_MEMORY_HOST=https://gcp-us-east4.memory.redis.io
+REDIS_AGENT_MEMORY_API_KEY=your_redis_agent_memory_api_key
+REDIS_AGENT_MEMORY_STORE_ID=435a1649d0af499790bc2159e090e3cb
+REDIS_AGENT_MEMORY_TTL_HOURS=24
+
+# Application Configuration
+DEBUG=true
+TESTING=false
+MAX_RETRIES=2
+REQUEST_TIMEOUT=30
+MAX_SHORT_TERM_MEMORY=10
+MAX_LONG_TERM_RETRIEVAL=5

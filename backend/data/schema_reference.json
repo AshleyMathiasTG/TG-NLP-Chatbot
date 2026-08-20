@@ -1,0 +1,3443 @@
+{
+  "tables": {
+    "bim_models": {
+      "primary_key": [
+        "bim_id"
+      ],
+      "row_count": 120,
+      "columns": [
+        {
+          "name": "bim_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "model_name",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "discipline",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "model_version",
+          "type": "varchar(20)",
+          "nullable": true
+        },
+        {
+          "name": "software",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "file_name",
+          "type": "varchar(255)",
+          "nullable": true
+        },
+        {
+          "name": "file_size_mb",
+          "type": "numeric(10,1)",
+          "nullable": true
+        },
+        {
+          "name": "clash_count",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "resolved_clashes",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "created_by_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "last_updated",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        }
+      ]
+    },
+    "change_orders": {
+      "primary_key": [
+        "change_order_id"
+      ],
+      "row_count": 320,
+      "columns": [
+        {
+          "name": "change_order_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "contract_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "co_number",
+          "type": "varchar(20)",
+          "nullable": true
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "submitted_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "approved_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "amount",
+          "type": "numeric(14,2)",
+          "nullable": true
+        },
+        {
+          "name": "days_added",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "co_type",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "approved_by_id",
+          "type": "integer",
+          "nullable": true
+        }
+      ]
+    },
+    "clients": {
+      "primary_key": [
+        "client_id"
+      ],
+      "row_count": 60,
+      "columns": [
+        {
+          "name": "client_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "client_name",
+          "type": "varchar(200)",
+          "nullable": false
+        },
+        {
+          "name": "industry",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "contact_name",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "contact_email",
+          "type": "varchar(200)",
+          "nullable": true
+        },
+        {
+          "name": "contact_phone",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "address",
+          "type": "varchar(500)",
+          "nullable": true
+        },
+        {
+          "name": "city",
+          "type": "varchar(100)",
+          "nullable": true
+        },
+        {
+          "name": "state",
+          "type": "varchar(10)",
+          "nullable": true
+        },
+        {
+          "name": "region_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "nullable": true
+        }
+      ]
+    },
+    "contracts": {
+      "primary_key": [
+        "contract_id"
+      ],
+      "row_count": 60,
+      "columns": [
+        {
+          "name": "contract_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "contract_number",
+          "type": "varchar(30)",
+          "nullable": false
+        },
+        {
+          "name": "contract_type",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "contract_value",
+          "type": "numeric(16,2)",
+          "nullable": true
+        },
+        {
+          "name": "signed_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "notice_to_proceed",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "substantial_completion",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "final_completion",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "retainage_pct",
+          "type": "numeric(5,2)",
+          "nullable": true
+        },
+        {
+          "name": "bonded",
+          "type": "boolean",
+          "nullable": true
+        },
+        {
+          "name": "bond_amount",
+          "type": "numeric(16,2)",
+          "nullable": true
+        },
+        {
+          "name": "insurance_expiry",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        }
+      ]
+    },
+    "cost_codes": {
+      "primary_key": [
+        "cost_code_id"
+      ],
+      "row_count": 65,
+      "columns": [
+        {
+          "name": "cost_code_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "code",
+          "type": "varchar(20)",
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "varchar(200)",
+          "nullable": false
+        },
+        {
+          "name": "category",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "unit_of_measure",
+          "type": "varchar(10)",
+          "nullable": true
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "nullable": true
+        }
+      ]
+    },
+    "crew_members": {
+      "primary_key": [
+        "crew_member_id"
+      ],
+      "row_count": 420,
+      "columns": [
+        {
+          "name": "crew_member_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "crew_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "employee_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "role",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "start_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "end_date",
+          "type": "date",
+          "nullable": true
+        }
+      ]
+    },
+    "crews": {
+      "primary_key": [
+        "crew_id"
+      ],
+      "row_count": 80,
+      "columns": [
+        {
+          "name": "crew_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "crew_name",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "foreman_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "craft_type",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "crew_size",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "start_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "end_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "shift",
+          "type": "varchar(20)",
+          "nullable": true
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "nullable": true
+        }
+      ]
+    },
+    "employee_certifications": {
+      "primary_key": [
+        "cert_id"
+      ],
+      "row_count": 420,
+      "columns": [
+        {
+          "name": "cert_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "employee_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "certification_name",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "cert_type",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "issuing_body",
+          "type": "varchar(100)",
+          "nullable": true
+        },
+        {
+          "name": "issue_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "expiry_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "cert_number",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "nullable": true
+        }
+      ]
+    },
+    "employees": {
+      "primary_key": [
+        "employee_id"
+      ],
+      "row_count": 350,
+      "columns": [
+        {
+          "name": "employee_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "employee_number",
+          "type": "varchar(20)",
+          "nullable": false
+        },
+        {
+          "name": "first_name",
+          "type": "varchar(80)",
+          "nullable": false
+        },
+        {
+          "name": "last_name",
+          "type": "varchar(80)",
+          "nullable": false
+        },
+        {
+          "name": "email",
+          "type": "varchar(200)",
+          "nullable": true
+        },
+        {
+          "name": "phone",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "role",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "department",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "craft_type",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "union_local",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "hire_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "termination_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "hourly_rate",
+          "type": "numeric(8,2)",
+          "nullable": true
+        },
+        {
+          "name": "salary",
+          "type": "numeric(12,2)",
+          "nullable": true
+        },
+        {
+          "name": "employment_type",
+          "type": "varchar(20)",
+          "nullable": true
+        },
+        {
+          "name": "region_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "supervisor_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "nullable": true
+        }
+      ]
+    },
+    "equipment": {
+      "primary_key": [
+        "equipment_id"
+      ],
+      "row_count": 300,
+      "columns": [
+        {
+          "name": "equipment_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "asset_tag",
+          "type": "varchar(20)",
+          "nullable": false
+        },
+        {
+          "name": "equipment_name",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "equipment_type",
+          "type": "varchar(100)",
+          "nullable": true
+        },
+        {
+          "name": "make",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "model",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "serial_number",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "year",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "purchase_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "purchase_cost",
+          "type": "numeric(14,2)",
+          "nullable": true
+        },
+        {
+          "name": "current_value",
+          "type": "numeric(14,2)",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "region_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "last_maintenance_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "next_maintenance_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "calibration_expiry",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "notes",
+          "type": "text",
+          "nullable": true
+        }
+      ]
+    },
+    "equipment_assignments": {
+      "primary_key": [
+        "assignment_id"
+      ],
+      "row_count": 350,
+      "columns": [
+        {
+          "name": "assignment_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "equipment_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "assigned_to_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "assigned_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "return_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "condition_out",
+          "type": "varchar(20)",
+          "nullable": true
+        },
+        {
+          "name": "condition_in",
+          "type": "varchar(20)",
+          "nullable": true
+        },
+        {
+          "name": "daily_rate",
+          "type": "numeric(10,2)",
+          "nullable": true
+        },
+        {
+          "name": "total_cost",
+          "type": "numeric(14,2)",
+          "nullable": true
+        },
+        {
+          "name": "notes",
+          "type": "text",
+          "nullable": true
+        }
+      ]
+    },
+    "inspection_records": {
+      "primary_key": [
+        "inspection_id"
+      ],
+      "row_count": 310,
+      "columns": [
+        {
+          "name": "inspection_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "inspection_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "inspection_type",
+          "type": "varchar(100)",
+          "nullable": true
+        },
+        {
+          "name": "inspector_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "external_inspector",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "area_inspected",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "result",
+          "type": "varchar(20)",
+          "nullable": true
+        },
+        {
+          "name": "deficiencies_found",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "deficiency_notes",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "reinspection_date",
+          "type": "date",
+          "nullable": true
+        }
+      ]
+    },
+    "install_rates": {
+      "primary_key": [
+        "install_rate_id"
+      ],
+      "row_count": 360,
+      "columns": [
+        {
+          "name": "install_rate_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "employee_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "crew_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "work_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "activity_code",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "quantity_planned",
+          "type": "numeric(10,2)",
+          "nullable": true
+        },
+        {
+          "name": "quantity_installed",
+          "type": "numeric(10,2)",
+          "nullable": true
+        },
+        {
+          "name": "unit_of_measure",
+          "type": "varchar(10)",
+          "nullable": true
+        },
+        {
+          "name": "install_rate",
+          "type": "numeric(10,3)",
+          "nullable": true
+        },
+        {
+          "name": "hours_worked",
+          "type": "numeric(6,2)",
+          "nullable": true
+        },
+        {
+          "name": "variance_pct",
+          "type": "numeric(6,2)",
+          "nullable": true
+        },
+        {
+          "name": "notes",
+          "type": "text",
+          "nullable": true
+        }
+      ]
+    },
+    "inventory": {
+      "primary_key": [
+        "inventory_id"
+      ],
+      "row_count": 850,
+      "columns": [
+        {
+          "name": "inventory_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "material_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "region_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "warehouse_location",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "quantity_on_hand",
+          "type": "numeric(12,1)",
+          "nullable": true
+        },
+        {
+          "name": "quantity_reserved",
+          "type": "numeric(12,1)",
+          "nullable": true
+        },
+        {
+          "name": "quantity_on_order",
+          "type": "numeric(12,1)",
+          "nullable": true
+        },
+        {
+          "name": "reorder_point",
+          "type": "numeric(12,1)",
+          "nullable": true
+        },
+        {
+          "name": "reorder_quantity",
+          "type": "numeric(12,1)",
+          "nullable": true
+        },
+        {
+          "name": "last_counted_date",
+          "type": "date",
+          "nullable": true
+        }
+      ]
+    },
+    "invoices": {
+      "primary_key": [
+        "invoice_id"
+      ],
+      "row_count": 420,
+      "columns": [
+        {
+          "name": "invoice_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "invoice_number",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "vendor_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "po_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "invoice_type",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "invoice_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "due_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "amount",
+          "type": "numeric(16,2)",
+          "nullable": true
+        },
+        {
+          "name": "tax_amount",
+          "type": "numeric(12,2)",
+          "nullable": true
+        },
+        {
+          "name": "retainage_held",
+          "type": "numeric(12,2)",
+          "nullable": true
+        },
+        {
+          "name": "net_amount",
+          "type": "numeric(16,2)",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "paid_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "payment_method",
+          "type": "varchar(30)",
+          "nullable": true
+        }
+      ]
+    },
+    "maintenance_records": {
+      "primary_key": [
+        "maintenance_id"
+      ],
+      "row_count": 300,
+      "columns": [
+        {
+          "name": "maintenance_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "equipment_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "maintenance_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "maintenance_type",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "performed_by",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "vendor_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "parts_replaced",
+          "type": "varchar(255)",
+          "nullable": true
+        },
+        {
+          "name": "cost",
+          "type": "numeric(12,2)",
+          "nullable": true
+        },
+        {
+          "name": "hours_out_of_service",
+          "type": "numeric(6,1)",
+          "nullable": true
+        },
+        {
+          "name": "next_maintenance_date",
+          "type": "date",
+          "nullable": true
+        }
+      ]
+    },
+    "material_categories": {
+      "primary_key": [
+        "category_id"
+      ],
+      "row_count": 35,
+      "columns": [
+        {
+          "name": "category_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "category_name",
+          "type": "varchar(100)",
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "varchar(255)",
+          "nullable": true
+        },
+        {
+          "name": "parent_category_id",
+          "type": "integer",
+          "nullable": true
+        }
+      ]
+    },
+    "material_requisitions": {
+      "primary_key": [
+        "requisition_id"
+      ],
+      "row_count": 380,
+      "columns": [
+        {
+          "name": "requisition_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "req_number",
+          "type": "varchar(20)",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "material_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "requested_by_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "request_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "required_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "quantity_requested",
+          "type": "numeric(12,1)",
+          "nullable": true
+        },
+        {
+          "name": "quantity_issued",
+          "type": "numeric(12,1)",
+          "nullable": true
+        },
+        {
+          "name": "unit_cost",
+          "type": "numeric(12,4)",
+          "nullable": true
+        },
+        {
+          "name": "total_cost",
+          "type": "numeric(14,2)",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "po_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "notes",
+          "type": "text",
+          "nullable": true
+        }
+      ]
+    },
+    "materials": {
+      "primary_key": [
+        "material_id"
+      ],
+      "row_count": 132,
+      "columns": [
+        {
+          "name": "material_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "part_number",
+          "type": "varchar(50)",
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "varchar(255)",
+          "nullable": true
+        },
+        {
+          "name": "category_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "manufacturer",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "unit_of_measure",
+          "type": "varchar(10)",
+          "nullable": true
+        },
+        {
+          "name": "unit_cost",
+          "type": "numeric(12,4)",
+          "nullable": true
+        },
+        {
+          "name": "lead_time_days",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "preferred_vendor_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "nullable": true
+        }
+      ]
+    },
+    "prefab_assemblies": {
+      "primary_key": [
+        "assembly_id"
+      ],
+      "row_count": 320,
+      "columns": [
+        {
+          "name": "assembly_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "bim_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "assembly_number",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "assembly_name",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "assembly_type",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "quantity",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "estimated_hours",
+          "type": "numeric(10,1)",
+          "nullable": true
+        },
+        {
+          "name": "actual_hours",
+          "type": "numeric(10,1)",
+          "nullable": true
+        },
+        {
+          "name": "material_cost",
+          "type": "numeric(14,2)",
+          "nullable": true
+        },
+        {
+          "name": "labor_cost",
+          "type": "numeric(14,2)",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "fabrication_start",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "fabrication_end",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "ship_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "install_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "location_in_building",
+          "type": "varchar(150)",
+          "nullable": true
+        }
+      ]
+    },
+    "productivity_logs": {
+      "primary_key": [
+        "log_id"
+      ],
+      "row_count": 400,
+      "columns": [
+        {
+          "name": "log_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "crew_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "activity_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "log_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "crew_size",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "hours_worked",
+          "type": "numeric(8,2)",
+          "nullable": true
+        },
+        {
+          "name": "quantity_planned",
+          "type": "numeric(12,1)",
+          "nullable": true
+        },
+        {
+          "name": "quantity_installed",
+          "type": "numeric(12,1)",
+          "nullable": true
+        },
+        {
+          "name": "unit_of_measure",
+          "type": "varchar(10)",
+          "nullable": true
+        },
+        {
+          "name": "install_rate",
+          "type": "numeric(10,3)",
+          "nullable": true
+        },
+        {
+          "name": "weather_condition",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "delay_hours",
+          "type": "numeric(6,2)",
+          "nullable": true
+        },
+        {
+          "name": "delay_reason",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "notes",
+          "type": "text",
+          "nullable": true
+        }
+      ]
+    },
+    "project_budget": {
+      "primary_key": [
+        "budget_id"
+      ],
+      "row_count": 354,
+      "columns": [
+        {
+          "name": "budget_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "cost_code_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "varchar(255)",
+          "nullable": true
+        },
+        {
+          "name": "budgeted_hours",
+          "type": "numeric(10,1)",
+          "nullable": true
+        },
+        {
+          "name": "budgeted_cost",
+          "type": "numeric(16,2)",
+          "nullable": true
+        },
+        {
+          "name": "actual_hours",
+          "type": "numeric(10,1)",
+          "nullable": true
+        },
+        {
+          "name": "actual_cost",
+          "type": "numeric(16,2)",
+          "nullable": true
+        },
+        {
+          "name": "committed_cost",
+          "type": "numeric(16,2)",
+          "nullable": true
+        },
+        {
+          "name": "percent_complete",
+          "type": "numeric(5,2)",
+          "nullable": true
+        },
+        {
+          "name": "forecast_at_completion",
+          "type": "numeric(16,2)",
+          "nullable": true
+        }
+      ]
+    },
+    "project_documents": {
+      "primary_key": [
+        "document_id"
+      ],
+      "row_count": 320,
+      "columns": [
+        {
+          "name": "document_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "document_type",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "document_name",
+          "type": "varchar(255)",
+          "nullable": true
+        },
+        {
+          "name": "document_number",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "revision",
+          "type": "varchar(20)",
+          "nullable": true
+        },
+        {
+          "name": "prepared_by_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "prepared_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "approved_by_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "approved_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "file_path",
+          "type": "varchar(500)",
+          "nullable": true
+        },
+        {
+          "name": "notes",
+          "type": "text",
+          "nullable": true
+        }
+      ]
+    },
+    "projects": {
+      "primary_key": [
+        "project_id"
+      ],
+      "row_count": 60,
+      "columns": [
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_number",
+          "type": "varchar(30)",
+          "nullable": false
+        },
+        {
+          "name": "project_name",
+          "type": "varchar(255)",
+          "nullable": false
+        },
+        {
+          "name": "project_type",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "client_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "region_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "address",
+          "type": "varchar(500)",
+          "nullable": true
+        },
+        {
+          "name": "city",
+          "type": "varchar(100)",
+          "nullable": true
+        },
+        {
+          "name": "state",
+          "type": "varchar(10)",
+          "nullable": true
+        },
+        {
+          "name": "planned_start",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "planned_end",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "actual_start",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "actual_end",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "estimated_value",
+          "type": "numeric(16,2)",
+          "nullable": true
+        },
+        {
+          "name": "gross_sq_ft",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "floors",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "project_manager_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "superintendent_id",
+          "type": "integer",
+          "nullable": true
+        }
+      ]
+    },
+    "punchlist_items": {
+      "primary_key": [
+        "item_id"
+      ],
+      "row_count": 430,
+      "columns": [
+        {
+          "name": "item_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "item_number",
+          "type": "varchar(20)",
+          "nullable": true
+        },
+        {
+          "name": "area",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "priority",
+          "type": "varchar(20)",
+          "nullable": true
+        },
+        {
+          "name": "assigned_to_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "identified_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "due_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "completed_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "verified_by_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "cost_to_complete",
+          "type": "numeric(12,2)",
+          "nullable": true
+        }
+      ]
+    },
+    "purchase_orders": {
+      "primary_key": [
+        "po_id"
+      ],
+      "row_count": 400,
+      "columns": [
+        {
+          "name": "po_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "po_number",
+          "type": "varchar(20)",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "vendor_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "cost_code_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "description",
+          "type": "varchar(255)",
+          "nullable": true
+        },
+        {
+          "name": "issue_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "required_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "po_amount",
+          "type": "numeric(16,2)",
+          "nullable": true
+        },
+        {
+          "name": "received_amount",
+          "type": "numeric(16,2)",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "delivery_address",
+          "type": "varchar(500)",
+          "nullable": true
+        },
+        {
+          "name": "created_by_id",
+          "type": "integer",
+          "nullable": true
+        }
+      ]
+    },
+    "regions": {
+      "primary_key": [
+        "region_id"
+      ],
+      "row_count": 20,
+      "columns": [
+        {
+          "name": "region_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "region_code",
+          "type": "varchar(20)",
+          "nullable": false
+        },
+        {
+          "name": "region_name",
+          "type": "varchar(150)",
+          "nullable": false
+        },
+        {
+          "name": "city",
+          "type": "varchar(100)",
+          "nullable": true
+        },
+        {
+          "name": "state",
+          "type": "varchar(10)",
+          "nullable": true
+        },
+        {
+          "name": "country",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "timezone",
+          "type": "varchar(100)",
+          "nullable": true
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "nullable": true
+        }
+      ]
+    },
+    "rfis": {
+      "primary_key": [
+        "rfi_id"
+      ],
+      "row_count": 350,
+      "columns": [
+        {
+          "name": "rfi_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "rfi_number",
+          "type": "varchar(20)",
+          "nullable": true
+        },
+        {
+          "name": "subject",
+          "type": "varchar(255)",
+          "nullable": true
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "submitted_by_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "submitted_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "required_by_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "answered_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "cost_impact",
+          "type": "numeric(14,2)",
+          "nullable": true
+        },
+        {
+          "name": "schedule_impact_days",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "answer",
+          "type": "text",
+          "nullable": true
+        }
+      ]
+    },
+    "safety_certifications": {
+      "primary_key": [
+        "safety_cert_id"
+      ],
+      "row_count": 420,
+      "columns": [
+        {
+          "name": "safety_cert_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "employee_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "certification_name",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "cert_type",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "issuing_body",
+          "type": "varchar(100)",
+          "nullable": true
+        },
+        {
+          "name": "issue_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "expiry_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "cert_number",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(20)",
+          "nullable": true
+        }
+      ]
+    },
+    "safety_incidents": {
+      "primary_key": [
+        "incident_id"
+      ],
+      "row_count": 310,
+      "columns": [
+        {
+          "name": "incident_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "incident_number",
+          "type": "varchar(20)",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "incident_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "incident_time",
+          "type": "varchar(10)",
+          "nullable": true
+        },
+        {
+          "name": "incident_type",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "severity",
+          "type": "varchar(20)",
+          "nullable": true
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "location_on_site",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "involved_employee_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "reported_by_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "body_part_affected",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "root_cause",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "corrective_action",
+          "type": "varchar(255)",
+          "nullable": true
+        },
+        {
+          "name": "days_lost",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "osha_recordable",
+          "type": "boolean",
+          "nullable": true
+        },
+        {
+          "name": "osha_case_number",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "investigation_complete",
+          "type": "boolean",
+          "nullable": true
+        }
+      ]
+    },
+    "subcontracts": {
+      "primary_key": [
+        "subcontract_id"
+      ],
+      "row_count": 220,
+      "columns": [
+        {
+          "name": "subcontract_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "subcontract_number",
+          "type": "varchar(20)",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "vendor_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "scope_of_work",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "trade",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "contract_value",
+          "type": "numeric(16,2)",
+          "nullable": true
+        },
+        {
+          "name": "executed_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "start_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "end_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "retainage_pct",
+          "type": "numeric(5,2)",
+          "nullable": true
+        },
+        {
+          "name": "amount_billed",
+          "type": "numeric(16,2)",
+          "nullable": true
+        },
+        {
+          "name": "amount_paid",
+          "type": "numeric(16,2)",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "performance_rating",
+          "type": "numeric(3,1)",
+          "nullable": true
+        }
+      ]
+    },
+    "submittals": {
+      "primary_key": [
+        "submittal_id"
+      ],
+      "row_count": 320,
+      "columns": [
+        {
+          "name": "submittal_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "submittal_number",
+          "type": "varchar(20)",
+          "nullable": true
+        },
+        {
+          "name": "spec_section",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "vendor_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "submitted_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "required_by_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "reviewed_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        },
+        {
+          "name": "reviewer_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "notes",
+          "type": "text",
+          "nullable": true
+        }
+      ]
+    },
+    "timesheets": {
+      "primary_key": [
+        "timesheet_id"
+      ],
+      "row_count": 500,
+      "columns": [
+        {
+          "name": "timesheet_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "employee_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "crew_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "work_date",
+          "type": "date",
+          "nullable": false
+        },
+        {
+          "name": "regular_hours",
+          "type": "numeric(5,2)",
+          "nullable": true
+        },
+        {
+          "name": "overtime_hours",
+          "type": "numeric(5,2)",
+          "nullable": true
+        },
+        {
+          "name": "doubletime_hours",
+          "type": "numeric(5,2)",
+          "nullable": true
+        },
+        {
+          "name": "cost_code_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "cost_code_desc",
+          "type": "varchar(200)",
+          "nullable": true
+        },
+        {
+          "name": "per_diem",
+          "type": "numeric(8,2)",
+          "nullable": true
+        },
+        {
+          "name": "notes",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "approved_by_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "approved_date",
+          "type": "date",
+          "nullable": true
+        }
+      ]
+    },
+    "toolbox_talks": {
+      "primary_key": [
+        "talk_id"
+      ],
+      "row_count": 330,
+      "columns": [
+        {
+          "name": "talk_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "talk_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "topic",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "conducted_by_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "attendee_count",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "duration_minutes",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "notes",
+          "type": "text",
+          "nullable": true
+        }
+      ]
+    },
+    "vendors": {
+      "primary_key": [
+        "vendor_id"
+      ],
+      "row_count": 50,
+      "columns": [
+        {
+          "name": "vendor_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "vendor_name",
+          "type": "varchar(200)",
+          "nullable": false
+        },
+        {
+          "name": "vendor_type",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "trade_specialty",
+          "type": "varchar(100)",
+          "nullable": true
+        },
+        {
+          "name": "contact_name",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "contact_email",
+          "type": "varchar(200)",
+          "nullable": true
+        },
+        {
+          "name": "contact_phone",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "address",
+          "type": "varchar(500)",
+          "nullable": true
+        },
+        {
+          "name": "city",
+          "type": "varchar(100)",
+          "nullable": true
+        },
+        {
+          "name": "state",
+          "type": "varchar(10)",
+          "nullable": true
+        },
+        {
+          "name": "region_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "insurance_expiry",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "insurance_amount",
+          "type": "numeric(14,2)",
+          "nullable": true
+        },
+        {
+          "name": "is_approved",
+          "type": "boolean",
+          "nullable": true
+        },
+        {
+          "name": "performance_rating",
+          "type": "numeric(3,1)",
+          "nullable": true
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "nullable": true
+        }
+      ]
+    },
+    "warranties": {
+      "primary_key": [
+        "warranty_id"
+      ],
+      "row_count": 220,
+      "columns": [
+        {
+          "name": "warranty_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "vendor_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "warranty_type",
+          "type": "varchar(80)",
+          "nullable": true
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "equipment_covered",
+          "type": "varchar(255)",
+          "nullable": true
+        },
+        {
+          "name": "start_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "end_date",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "warranty_value",
+          "type": "numeric(14,2)",
+          "nullable": true
+        },
+        {
+          "name": "contact_name",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "contact_phone",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "contact_email",
+          "type": "varchar(200)",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(20)",
+          "nullable": true
+        }
+      ]
+    },
+    "work_activities": {
+      "primary_key": [
+        "activity_id"
+      ],
+      "row_count": 420,
+      "columns": [
+        {
+          "name": "activity_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "project_id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "activity_code",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "activity_name",
+          "type": "varchar(150)",
+          "nullable": true
+        },
+        {
+          "name": "phase",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "planned_start",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "planned_finish",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "actual_start",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "actual_finish",
+          "type": "date",
+          "nullable": true
+        },
+        {
+          "name": "budgeted_hours",
+          "type": "numeric(10,1)",
+          "nullable": true
+        },
+        {
+          "name": "actual_hours",
+          "type": "numeric(10,1)",
+          "nullable": true
+        },
+        {
+          "name": "percent_complete",
+          "type": "numeric(5,2)",
+          "nullable": true
+        },
+        {
+          "name": "predecessor_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "cost_code_id",
+          "type": "integer",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "type": "varchar(30)",
+          "nullable": true
+        }
+      ]
+    }
+  },
+  "foreign_keys": [
+    {
+      "child_table": "bim_models",
+      "child_column": "created_by_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "bim_models",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "change_orders",
+      "child_column": "approved_by_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "change_orders",
+      "child_column": "contract_id",
+      "parent_table": "contracts",
+      "parent_column": "contract_id"
+    },
+    {
+      "child_table": "change_orders",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "clients",
+      "child_column": "region_id",
+      "parent_table": "regions",
+      "parent_column": "region_id"
+    },
+    {
+      "child_table": "contracts",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "crew_members",
+      "child_column": "crew_id",
+      "parent_table": "crews",
+      "parent_column": "crew_id"
+    },
+    {
+      "child_table": "crew_members",
+      "child_column": "employee_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "crews",
+      "child_column": "foreman_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "crews",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "employee_certifications",
+      "child_column": "employee_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "employees",
+      "child_column": "region_id",
+      "parent_table": "regions",
+      "parent_column": "region_id"
+    },
+    {
+      "child_table": "employees",
+      "child_column": "supervisor_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "equipment",
+      "child_column": "region_id",
+      "parent_table": "regions",
+      "parent_column": "region_id"
+    },
+    {
+      "child_table": "equipment_assignments",
+      "child_column": "assigned_to_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "equipment_assignments",
+      "child_column": "equipment_id",
+      "parent_table": "equipment",
+      "parent_column": "equipment_id"
+    },
+    {
+      "child_table": "equipment_assignments",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "inspection_records",
+      "child_column": "inspector_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "inspection_records",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "install_rates",
+      "child_column": "crew_id",
+      "parent_table": "crews",
+      "parent_column": "crew_id"
+    },
+    {
+      "child_table": "install_rates",
+      "child_column": "employee_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "install_rates",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "inventory",
+      "child_column": "material_id",
+      "parent_table": "materials",
+      "parent_column": "material_id"
+    },
+    {
+      "child_table": "inventory",
+      "child_column": "region_id",
+      "parent_table": "regions",
+      "parent_column": "region_id"
+    },
+    {
+      "child_table": "invoices",
+      "child_column": "po_id",
+      "parent_table": "purchase_orders",
+      "parent_column": "po_id"
+    },
+    {
+      "child_table": "invoices",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "invoices",
+      "child_column": "vendor_id",
+      "parent_table": "vendors",
+      "parent_column": "vendor_id"
+    },
+    {
+      "child_table": "maintenance_records",
+      "child_column": "equipment_id",
+      "parent_table": "equipment",
+      "parent_column": "equipment_id"
+    },
+    {
+      "child_table": "maintenance_records",
+      "child_column": "vendor_id",
+      "parent_table": "vendors",
+      "parent_column": "vendor_id"
+    },
+    {
+      "child_table": "material_categories",
+      "child_column": "parent_category_id",
+      "parent_table": "material_categories",
+      "parent_column": "category_id"
+    },
+    {
+      "child_table": "material_requisitions",
+      "child_column": "material_id",
+      "parent_table": "materials",
+      "parent_column": "material_id"
+    },
+    {
+      "child_table": "material_requisitions",
+      "child_column": "po_id",
+      "parent_table": "purchase_orders",
+      "parent_column": "po_id"
+    },
+    {
+      "child_table": "material_requisitions",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "material_requisitions",
+      "child_column": "requested_by_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "materials",
+      "child_column": "category_id",
+      "parent_table": "material_categories",
+      "parent_column": "category_id"
+    },
+    {
+      "child_table": "materials",
+      "child_column": "preferred_vendor_id",
+      "parent_table": "vendors",
+      "parent_column": "vendor_id"
+    },
+    {
+      "child_table": "prefab_assemblies",
+      "child_column": "bim_id",
+      "parent_table": "bim_models",
+      "parent_column": "bim_id"
+    },
+    {
+      "child_table": "prefab_assemblies",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "productivity_logs",
+      "child_column": "activity_id",
+      "parent_table": "work_activities",
+      "parent_column": "activity_id"
+    },
+    {
+      "child_table": "productivity_logs",
+      "child_column": "crew_id",
+      "parent_table": "crews",
+      "parent_column": "crew_id"
+    },
+    {
+      "child_table": "productivity_logs",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "project_budget",
+      "child_column": "cost_code_id",
+      "parent_table": "cost_codes",
+      "parent_column": "cost_code_id"
+    },
+    {
+      "child_table": "project_budget",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "project_documents",
+      "child_column": "approved_by_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "project_documents",
+      "child_column": "prepared_by_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "project_documents",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "projects",
+      "child_column": "client_id",
+      "parent_table": "clients",
+      "parent_column": "client_id"
+    },
+    {
+      "child_table": "projects",
+      "child_column": "project_manager_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "projects",
+      "child_column": "region_id",
+      "parent_table": "regions",
+      "parent_column": "region_id"
+    },
+    {
+      "child_table": "projects",
+      "child_column": "superintendent_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "punchlist_items",
+      "child_column": "assigned_to_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "punchlist_items",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "punchlist_items",
+      "child_column": "verified_by_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "purchase_orders",
+      "child_column": "cost_code_id",
+      "parent_table": "cost_codes",
+      "parent_column": "cost_code_id"
+    },
+    {
+      "child_table": "purchase_orders",
+      "child_column": "created_by_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "purchase_orders",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "purchase_orders",
+      "child_column": "vendor_id",
+      "parent_table": "vendors",
+      "parent_column": "vendor_id"
+    },
+    {
+      "child_table": "rfis",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "rfis",
+      "child_column": "submitted_by_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "safety_certifications",
+      "child_column": "employee_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "safety_incidents",
+      "child_column": "involved_employee_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "safety_incidents",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "safety_incidents",
+      "child_column": "reported_by_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "subcontracts",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "subcontracts",
+      "child_column": "vendor_id",
+      "parent_table": "vendors",
+      "parent_column": "vendor_id"
+    },
+    {
+      "child_table": "submittals",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "submittals",
+      "child_column": "reviewer_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "submittals",
+      "child_column": "vendor_id",
+      "parent_table": "vendors",
+      "parent_column": "vendor_id"
+    },
+    {
+      "child_table": "timesheets",
+      "child_column": "approved_by_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "timesheets",
+      "child_column": "cost_code_id",
+      "parent_table": "cost_codes",
+      "parent_column": "cost_code_id"
+    },
+    {
+      "child_table": "timesheets",
+      "child_column": "crew_id",
+      "parent_table": "crews",
+      "parent_column": "crew_id"
+    },
+    {
+      "child_table": "timesheets",
+      "child_column": "employee_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "timesheets",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "toolbox_talks",
+      "child_column": "conducted_by_id",
+      "parent_table": "employees",
+      "parent_column": "employee_id"
+    },
+    {
+      "child_table": "toolbox_talks",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "vendors",
+      "child_column": "region_id",
+      "parent_table": "regions",
+      "parent_column": "region_id"
+    },
+    {
+      "child_table": "warranties",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    },
+    {
+      "child_table": "warranties",
+      "child_column": "vendor_id",
+      "parent_table": "vendors",
+      "parent_column": "vendor_id"
+    },
+    {
+      "child_table": "work_activities",
+      "child_column": "cost_code_id",
+      "parent_table": "cost_codes",
+      "parent_column": "cost_code_id"
+    },
+    {
+      "child_table": "work_activities",
+      "child_column": "predecessor_id",
+      "parent_table": "work_activities",
+      "parent_column": "activity_id"
+    },
+    {
+      "child_table": "work_activities",
+      "child_column": "project_id",
+      "parent_table": "projects",
+      "parent_column": "project_id"
+    }
+  ],
+  "enum_values": {
+    "bim_models": {
+      "discipline": [
+        "Electrical",
+        "Fire Alarm",
+        "Low Voltage"
+      ],
+      "status": [
+        "Approved",
+        "Draft",
+        "In Review",
+        "Superseded"
+      ]
+    },
+    "change_orders": {
+      "status": [
+        "Approved",
+        "Pending",
+        "Rejected",
+        "Void"
+      ],
+      "co_type": [
+        "Design Error",
+        "Differing Conditions",
+        "Force Majeure",
+        "Material Escalation",
+        "Owner Requested",
+        "Scope Expansion",
+        "Value Engineering"
+      ]
+    },
+    "clients": {
+      "industry": [
+        "Commercial Office",
+        "Data Center",
+        "Education",
+        "Government",
+        "Healthcare",
+        "Hospitality",
+        "Manufacturing",
+        "Multi-Family Residential",
+        "Renewable Energy",
+        "Retail",
+        "Semiconductor",
+        "Transportation"
+      ]
+    },
+    "contracts": {
+      "contract_type": [
+        "Design-Build",
+        "GMP",
+        "Lump Sum",
+        "T&M",
+        "Unit Price"
+      ],
+      "status": [
+        "Active",
+        "Closed",
+        "Draft",
+        "Executed"
+      ]
+    },
+    "cost_codes": {
+      "category": [
+        "Equipment",
+        "Labor",
+        "Material",
+        "Overhead",
+        "Subcontract"
+      ]
+    },
+    "crews": {
+      "shift": [
+        "Day",
+        "Evening",
+        "Night"
+      ]
+    },
+    "employee_certifications": {
+      "cert_type": [
+        "Equipment",
+        "License",
+        "OSHA",
+        "Safety"
+      ]
+    },
+    "employees": {
+      "employment_type": [
+        "Hourly",
+        "Salaried"
+      ]
+    },
+    "equipment": {
+      "status": [
+        "Available",
+        "In Repair",
+        "In Use",
+        "Retired"
+      ]
+    },
+    "inspection_records": {
+      "result": [
+        "Conditional",
+        "Fail",
+        "Pass",
+        "Pending"
+      ]
+    },
+    "invoices": {
+      "invoice_type": [
+        "Client Billing",
+        "Subcontractor",
+        "Vendor"
+      ],
+      "status": [
+        "Approved",
+        "Disputed",
+        "Paid",
+        "Pending"
+      ],
+      "payment_method": [
+        "ACH",
+        "Check",
+        "Credit Card",
+        "Wire Transfer"
+      ]
+    },
+    "maintenance_records": {
+      "maintenance_type": [
+        "Calibration",
+        "Corrective",
+        "Inspection",
+        "Preventive"
+      ]
+    },
+    "material_requisitions": {
+      "status": [
+        "Approved",
+        "Cancelled",
+        "Issued",
+        "Partial",
+        "Pending"
+      ]
+    },
+    "prefab_assemblies": {
+      "assembly_type": [
+        "Conduit Kit",
+        "Device Package",
+        "Distribution Kit",
+        "Header Assembly",
+        "Junction Box Assembly",
+        "Lighting Control Panel",
+        "Motor Starter Package",
+        "Panel Assembly",
+        "Raceway Kit",
+        "Wire Harness"
+      ],
+      "status": [
+        "Complete",
+        "Designed",
+        "In Fabrication",
+        "Installed",
+        "Shipped"
+      ]
+    },
+    "productivity_logs": {
+      "weather_condition": [
+        "Clear",
+        "Cloudy",
+        "Cold (<35\u00b0F)",
+        "Hot (>95\u00b0F)",
+        "Light Rain",
+        "Windy"
+      ],
+      "delay_reason": [
+        "Access not available",
+        "Change in scope",
+        "Drawing not released",
+        "Equipment breakdown",
+        "Inspection hold",
+        "Manpower shortage",
+        "Material delay",
+        "Other trade conflict",
+        "Owner delay",
+        "RFI pending",
+        "Weather"
+      ]
+    },
+    "project_documents": {
+      "document_type": [
+        "Arc Flash Study",
+        "As-Built Drawing",
+        "Certificate of Final Completion",
+        "Certificate of Substantial Completion",
+        "Equipment Submittal",
+        "Inspection Report",
+        "Load Schedule",
+        "O&M Manual",
+        "Permit Card",
+        "Short Circuit Study",
+        "Spare Parts List",
+        "Test & Commissioning Report",
+        "Training Record",
+        "Warranty Certificate"
+      ],
+      "status": [
+        "Draft",
+        "Final",
+        "Superseded"
+      ]
+    },
+    "projects": {
+      "status": [
+        "Active",
+        "Closeout",
+        "Complete",
+        "On Hold",
+        "Preconstruction"
+      ]
+    },
+    "punchlist_items": {
+      "priority": [
+        "Critical",
+        "High",
+        "Low",
+        "Medium"
+      ],
+      "status": [
+        "Complete",
+        "In Progress",
+        "Open",
+        "Verified"
+      ]
+    },
+    "purchase_orders": {
+      "status": [
+        "Cancelled",
+        "Complete",
+        "Draft",
+        "Issued",
+        "Partial"
+      ]
+    },
+    "rfis": {
+      "status": [
+        "Answered",
+        "Closed",
+        "Open",
+        "Void"
+      ]
+    },
+    "safety_certifications": {
+      "cert_type": [
+        "Equipment",
+        "License",
+        "OSHA",
+        "Safety"
+      ],
+      "status": [
+        "Active",
+        "Expired"
+      ]
+    },
+    "safety_incidents": {
+      "incident_type": [
+        "First Aid",
+        "LTA",
+        "Near Miss",
+        "Property Damage",
+        "Recordable"
+      ],
+      "severity": [
+        "High",
+        "Low",
+        "Medium"
+      ]
+    },
+    "subcontracts": {
+      "trade": [
+        "Concrete Work",
+        "Demolition",
+        "Fire Alarm",
+        "Fire Protection",
+        "Instrumentation & Controls",
+        "Low Voltage / Data",
+        "Mechanical \u2014 HVAC",
+        "Security & Access Control",
+        "Solar / PV",
+        "TAB"
+      ],
+      "status": [
+        "Active",
+        "Complete",
+        "Draft",
+        "Terminated"
+      ]
+    },
+    "submittals": {
+      "status": [
+        "Approved",
+        "Approved As Noted",
+        "Pending",
+        "Rejected",
+        "Resubmit",
+        "Under Review"
+      ]
+    },
+    "vendors": {
+      "vendor_type": [
+        "Equipment Rental",
+        "Maintenance",
+        "Material Supplier",
+        "Subcontractor"
+      ],
+      "trade_specialty": [
+        "Access Control",
+        "Civil",
+        "Controls",
+        "Demolition",
+        "Fire Alarm",
+        "Fire Protection",
+        "HVAC",
+        "Instrumentation",
+        "Low Voltage",
+        "Mechanical",
+        "Security",
+        "Solar",
+        "Solar/Wind",
+        "Specialty Electrical",
+        "Switchgear",
+        "TAB"
+      ]
+    },
+    "warranties": {
+      "warranty_type": [
+        "Equipment Manufacturer",
+        "Labor Warranty",
+        "Material Warranty",
+        "Subcontractor Warranty",
+        "System Warranty"
+      ],
+      "status": [
+        "Active",
+        "Claimed",
+        "Expired"
+      ]
+    },
+    "work_activities": {
+      "phase": [
+        "Above Ceiling",
+        "Closeout",
+        "Finish",
+        "Rough-In",
+        "Startup & Testing",
+        "Underground"
+      ],
+      "status": [
+        "Complete",
+        "In Progress",
+        "Not Started",
+        "On Hold"
+      ]
+    }
+  }
+}

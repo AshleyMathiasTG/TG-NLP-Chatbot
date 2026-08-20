@@ -1,0 +1,25 @@
+{
+  "documents": [
+    {
+      "document_id": "67d664a2-fd5b-4747-8cb1-dc571f2c811e",
+      "filename": "FSD.docx",
+      "chunk_count": 13,
+      "uploaded_at": "2026-05-20T10:13:26.601148+00:00",
+      "chunking_strategy": "fixed"
+    },
+    {
+      "document_id": "6f4d0ca8-0bd1-4106-b418-b06f77536604",
+      "filename": "FSD.docx",
+      "chunk_count": 1,
+      "uploaded_at": "2026-05-21T17:44:52.201008+00:00",
+      "chunking_strategy": "fixed"
+    },
+    {
+      "document_id": "aed0ded9-30cb-4bb8-9abd-a563a25007db",
+      "filename": "FSD2.docx",
+      "chunk_count": 1,
+      "uploaded_at": "2026-05-21T17:45:03.252535+00:00",
+      "chunking_strategy": "fixed"
+    }
+  ]
+}
